@@ -1,5 +1,6 @@
 package com.pluralsight;
 
+import java.awt.*;
 import java.util.Scanner;
 
 public class CellphoneApplication {
@@ -40,6 +41,25 @@ public class CellphoneApplication {
         System.out.println("Owner: " + phone.getOwner());
 
         scanner.close();
+        // First phone
+        CellPhone cellPhone1 = new CellPhone();
+        cellPhone1.setSerialNumber(1111111);
+        cellPhone1.setModel("iPhone 13");
+        cellPhone1.setCarrier("AT&T");
+        cellPhone1.setPhoneNumber("888-111-1111");
+        cellPhone1.setOwner("Alice");
+
+        // Second phone
+        CellPhone cellPhone2 = new CellPhone();
+        cellPhone2.setSerialNumber(2222222);
+        cellPhone2.setModel("Samsung Galaxy S22");
+        cellPhone2.setCarrier("Verizon");
+        cellPhone2.setPhoneNumber("888-222-2222");
+        cellPhone2.setOwner("Bob");
+
+        // Phones dial each other
+        cellPhone1.dial(cellPhone2.getPhoneNumber());
+        cellPhone2.dial(cellPhone1.getPhoneNumber());
     }
 }
 

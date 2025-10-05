@@ -25,4 +25,9 @@ public class CellPhone {
 
     public String getOwner() { return owner; }
     public void setOwner(String owner) { this.owner = owner; }
+
+    public void dial(String phoneNumber) {
+        System.out.println(owner + " is dialing " + phoneNumber + "...");
+    }
 }
+
